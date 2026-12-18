@@ -1,0 +1,10 @@
+# Backups / datos sensibles
+*.sql
+*.bak
+*_cookies.txt
+
+# Sistema / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

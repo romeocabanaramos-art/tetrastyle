@@ -1,0 +1,55 @@
+==========================================================
+  CÓMO PONER TUS FOTOS REALES EN LOS PRODUCTOS
+==========================================================
+
+Esta carpeta (assets/img) es donde van las fotos de tus prendas.
+
+----------------------------------------------------------
+PASO 1 · Copia tus fotos aquí
+----------------------------------------------------------
+Pega tus archivos de imagen dentro de esta carpeta.
+Nombres RECOMENDADOS (sin espacios ni tildes/ñ):
+
+    camiseta-overside.jpg
+    camisa-lino.jpg
+    jeans-skinny.jpg
+    vestido-midi.jpg
+    sudadera.jpg
+    zapatillas.jpg
+    polo-pique.jpg
+    gorra.jpg
+
+Formatos que funcionan: .jpg  .jpeg  .png  .webp
+
+----------------------------------------------------------
+PASO 2 · Cambia la ruta en la base de datos
+----------------------------------------------------------
+En la tabla "productos", columna "img", pon la ruta así:
+
+    assets/img/camiseta-overside.jpg
+
+(antes decía algo como:  img.php?n=Camiseta...)
+
+----------------------------------------------------------
+CÓMO EDITAR LA TABLA (dos formas)
+----------------------------------------------------------
+FORMA A · VS Code (Database Client)
+  1. Abre VS Code en la carpeta del proyecto.
+  2. Panel izquierdo: icono de base de datos (Database Client).
+  3. tienda_moda  >  tables  >  productos  (clic derecho > Open Table).
+  4. Edita la celda de la columna "img".
+  5. Pulsa el botón de GUARDAR (✓).
+
+FORMA B · phpMyAdmin
+  1. http://localhost/phpmyadmin
+  2. Base de datos: tienda_moda  >  tabla: productos  >  Examinar.
+  3. Pulsa "Editar" en la fila del producto.
+  4. Cambia el campo "img" y pulsa "Continuar".
+
+----------------------------------------------------------
+CONSEJOS DE TAMAÑO (para que cargue rápido)
+----------------------------------------------------------
+- Forma VERTICAL (más alta que ancha), proporción 3:4.
+- Tamaño ideal: 900 x 1200 píxeles.
+- Peso: menos de 200 KB por foto.
+- Fondo claro y liso se ve mejor (estilo tienda de moda).

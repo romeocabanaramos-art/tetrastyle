@@ -1,0 +1,12 @@
+# =========================================================
+#  Configuración de Apache para la tienda
+# =========================================================
+#  Apache no conoce algunos formatos de imagen modernos.
+#  Aquí se los enseñamos, para que las fotos se muestren bien.
+#
+#  (Si algún día subes una foto .avif y no se ve, este archivo
+#   es el que lo soluciona.)
+# =========================================================
+
+AddType image/avif .avif
+AddType image/webp .webp

@@ -1,0 +1,86 @@
+/* =========================================================
+   Panel de empleados · TetraStyle
+   (usa las variables de assets/hm.css)
+   ========================================================= */
+.user-tag { font-size: 12px; color: var(--muted); letter-spacing: .3px; white-space: nowrap; }
+
+.panel-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+/* En Registrar venta: prendas arriba y datos del cliente debajo */
+#form-venta .panel-cols { grid-template-columns: 1fr; max-width: 900px; }
+.panel-card { border: 1px solid var(--line); background: var(--surface); padding: 24px; }
+.panel-card h2 { font-size: 16px; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px; }
+.panel-card h3 { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin: 24px 0 12px; }
+.panel-card h3:first-of-type { margin-top: 0; }
+.panel-note { color: var(--muted); font-size: 13px; margin: 0 0 18px; }
+.panel-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+.cat-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn-cat { padding: 8px 12px; font-size: 12px; letter-spacing: .5px; }
+
+.panel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 0 0 30px; }
+.stat { border: 1px solid var(--line); background: var(--surface); padding: 20px; }
+.stat span { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
+.stat strong { display: block; font-size: 27px; margin-top: 6px; font-weight: 700; }
+
+.tabla-responsive { overflow-x: auto; }
+.tabla { width: 100%; border-collapse: collapse; font-size: 13px; }
+.tabla th, .tabla td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; }
+.tabla th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .8px; }
+.tabla td.num, .tabla th.num { text-align: right; }
+.tabla tbody tr:hover td { background: var(--soft); }
+.tabla a:hover { text-decoration: underline; }
+.vacio { color: var(--muted); font-size: 13px; padding: 16px 0; }
+
+/* ---------- Login ---------- */
+.login-wrap { max-width: 420px; margin: 60px auto; }
+.login-card { border: 1px solid var(--line); background: var(--surface); padding: 32px; }
+.login-card h1 { font-size: 22px; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px; }
+.login-card p { color: var(--muted); font-size: 13px; margin: 0 0 24px; }
+.login-err { border: 1px solid var(--accent); color: #ff8a8a; padding: 12px 14px; margin-bottom: 18px; font-size: 13px; }
+.login-card .btn { width: 100%; }
+.login-hint { color: var(--muted); font-size: 12px; margin: 20px 0 0; border-top: 1px solid var(--line); padding-top: 14px; }
+
+/* ---------- Registrar venta ---------- */
+.item-sel, .item-input {
+  width: 100%; padding: 9px 10px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--text);
+  font-family: inherit; font-size: 13px; outline: none;
+}
+.item-sel:focus, .item-input:focus { border-color: var(--text); }
+/* El desplegable nativo usa fondo claro: forzamos texto oscuro para que se vean los nombres */
+.item-sel option { color: #111; background: #fff; }
+.item-sel { min-width: 200px; }
+.item-input { min-width: 84px; }
+#items-table { min-width: 720px; }
+#items-table td { vertical-align: middle; }
+#items-table th { white-space: nowrap; }
+.btn-del { background: none; border: 1px solid var(--line); color: var(--muted); cursor: pointer; padding: 6px 10px; font-size: 12px; }
+.btn-del:hover { color: var(--accent); border-color: var(--accent); }
+.resumen-venta { border: 1px solid var(--line); padding: 16px; margin-top: 18px; }
+.resumen-venta .sum-row { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 8px; }
+.resumen-venta .sum-row.total { font-size: 17px; font-weight: 700; margin: 12px 0 0; }
+.demo-note { color: var(--muted); font-size: 12px; margin-top: 14px; }
+
+/* ---------- Agregar producto ---------- */
+.admin-box { max-width: 760px; margin: 0 auto; }
+.admin-card { border: 1px solid var(--line); background: var(--surface); padding: 24px; }
+.admin-card h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin: 26px 0 12px; }
+.admin-card h3:first-child { margin-top: 0; }
+.field select {
+  width: 100%; padding: 13px 14px; border: 1px solid var(--line);
+  font-size: 14px; font-family: inherit; color: var(--text);
+  background: var(--surface); outline: none; border-radius: var(--radius);
+}
+.field select:focus { border-color: var(--text); }
+.admin-actions { display: flex; gap: 12px; align-items: center; margin-top: 22px; flex-wrap: wrap; }
+.admin-ok { border: 1px solid #2f8a4f; color: #7fe0a0; padding: 12px 14px; margin-bottom: 18px; }
+.admin-err { border: 1px solid var(--accent); color: #ff8a8a; padding: 12px 14px; margin-bottom: 18px; }
+.fila-color { display: grid; grid-template-columns: 1fr 90px 1.4fr; gap: 10px; margin-bottom: 10px; }
+.fila-color input[type="color"] { width: 100%; height: 43px; padding: 2px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
+.ayuda { color: var(--muted); font-size: 12px; margin: -6px 0 14px; }
+
+@media (max-width: 900px) {
+  .panel-cols { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .fila-color { grid-template-columns: 1fr; }
+}
